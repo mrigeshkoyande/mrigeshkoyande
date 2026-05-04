@@ -1,117 +1,283 @@
 # 👋 Hey there, I'm **Mrigesh Koyande** 🚀
 
 <p align="center">
-  <b>🎮 Gaming Content Creator | 📱 Android Developer | 🤖 AI & ML Enthusiast | 📊 Data Analyst</b>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+Engineer;Android+Developer;Hackathon+Winner;Building+Scalable+AI+Projects;Open+Source+Contributor" />
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCEPou_Of0PlXjsFY2h8km4g"><img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" /></a>
-  <a href="https://www.instagram.com/mrigeshkoyande/"><img src="https://img.shields.io/badge/Instagram-Follow-pink?style=for-the-badge&logo=instagram" /></a>
-  <a href="https://in.linkedin.com/in/mrigesh-koyande-783309315"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+  <b>💻 Full Stack Developer | 🤖 AI Engineer | 📱 Android Developer | 🏆 Hackathon Enthusiast</b>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/mrigeshkoyande">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  
+  <a href="https://github.com/mrigeshkoyande">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  
+  <a href="https://www.youtube.com/channel/UCEPou_Of0PlXjsFY2h8km4g">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" />
+  </a>
+  
+  <a href="https://www.instagram.com/mrigeshkoyande/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram" />
+  </a>
 </p>
 
 ---
 
-## 🧠 Who Am I?
+# 🧠 About Me
 
-I’m **Mrigesh Koyande**, a tech-driven gamer and creator from **India 🇮🇳**. I blend **competitive gaming** with **real-world tech skills**, creating content that entertains while I build a strong foundation in **Android Development, AI/ML, and Data Analytics**.
+I’m **Mrigesh Koyande**, a passionate **Full Stack Developer & AI Engineer** from **India 🇮🇳**, focused on building scalable web applications, AI-powered systems, and modern mobile experiences.
 
-🎥 With **1200+ YouTube videos**, I’ve built a growing gaming community around **Free Fire Max**, clutch plays, and high-energy live streams.
+🚀 I enjoy solving real-world problems using technology and have worked on projects involving:
 
-💡 I believe in **learning by building**, **sharing by creating**, and **growing consistently**.
+- 🌐 Full Stack Web Development
+- 🤖 Artificial Intelligence & Machine Learning
+- 📱 Android Development
+- 🛰️ Computer Vision & AI Automation
+- 📊 Data Analytics & Visualization
 
----
+🏆 Over the past few years, I’ve:
+- 🥇 Won **3 Hackathons**
+- 🎯 Been **Finalist in 3 Hackathons**
+- 🚀 Participated in **15+ Hackathons**
+- 🤖 Built **12+ AI Projects**
+- 🎤 Organized **2 Hackathons**
+- 🌍 Attended **25+ Tech Events**
 
-## 🚀 What I Do Best
-
-### 🎮 Gaming & Content Creation
-
-* 🔥 Free Fire Max competitive gameplay
-* 💥 1v4 clutch & pressure situations
-* 🎥 Live streaming & audience engagement
-* 📈 YouTube growth & content strategy
-
-### 📱 Android Development
-
-* ⚙️ Kotlin & Java
-* 🎨 Modern UI/UX principles
-* 🏗️ MVVM & clean architecture basics
-
-### 🤖 AI & Machine Learning
-
-* 📊 ML fundamentals & algorithms
-* 🧪 Hands-on projects
-* 🧠 TensorFlow & scikit-learn
-
-### 📊 Data Analytics
-
-* 🐍 Python for analysis
-* 🗃️ SQL for querying data
-* 📑 Excel for insights & reporting
+💡 I believe in **learning by building**, **creating impactful products**, and **sharing knowledge with the community**.
 
 ---
 
-## 🧰 Tech Stack
+# ⚡ Tech Stack
 
-```
-Languages   : Kotlin | Java | Python | SQL | C | C++ | HTML | CSS
-Frameworks  : Android SDK | TensorFlow | NumPy | Pandas
-Tools       : Git | GitHub | Excel | VS Code | Power BI | Tableau | Android Studio
-Domains     : Android | AI/ML | Data Analytics | Cybersecurity | Gaming
-```
+## 💻 Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,java,cpp,kotlin,c,html,css" />
+</p>
 
 ---
 
-## 💼 Internship Experience
+## 🌐 Frontend Development
 
-### 📊 Data Analyst Intern — **Elevate Labs**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
 
-🗓️ **Nov 2025 – Dec 2025** · 2 Months
+- React.js
+- Responsive UI Design
+- Modern Web Interfaces
+
+---
+
+## ⚙️ Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+- Node.js
+- Express.js
+- REST APIs
+- Backend Architecture
+
+---
+
+## 📱 Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin" />
+</p>
+
+- Kotlin
+- Jetpack Compose
+- Material Design 3
+- MVVM Architecture
+
+---
+
+## 🗄️ Databases & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,docker,kubernetes,git,github" />
+</p>
+
+- PostgreSQL
+- Firebase
+- Docker
+- Kubernetes
+- Git & GitHub
+
+---
+
+## 🤖 AI / ML & Data Analytics
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+</p>
+
+- Machine Learning
+- NLP
+- Computer Vision
+- TensorFlow
+- Pandas
+- Power BI
+- Scikit-learn
+
+---
+
+# 💼 Experience
+
+## 💻 Software Development Engineer Intern — **Bluestock™**
+
+📅 **Aug 2025 – Sep 2025**  
 🌍 Remote
 
-* Analyzed real-world datasets to extract actionable insights
-* Performed data cleaning, transformation, and visualization
-* Worked with **Python, SQL, Excel**, and analytical workflows
+- Built full-stack features using **React + Node.js + PostgreSQL**
+- Developed and optimized REST APIs
+- Worked on real-time stock market systems
+- Collaborated on backend workflows and debugging
 
 ---
 
-### 💻 Software Development Engineer (SDE) Intern — **Bluestock™🔺**
+## 📊 Data Analyst Intern — **Elevate Labs**
 
-🗓️ **Aug 2025 – Sep 2025** · 2 Months
+📅 **Nov 2025 – Dec 2025**  
 🌍 Remote
 
-* Developed backend logic using **Node.js (server-side)**
-* Managed and queried **PostgreSQL databases**
-* Collaborated on APIs, system workflows, and debugging
-* Gained exposure to industry-level development practices
+- Performed business data analysis using **Excel & Power BI**
+- Built dashboards and reporting systems
+- Extracted actionable insights from datasets
+- Worked with analytical workflows using Python & SQL
 
 ---
 
-## 📜 Certifications & Learning
+# 🚀 Featured Projects
 
-* 🏆 Android Development Certification
-* 🧠 AI & ML Certification (project-based)
-* 📊 Data Analyst Certification (Python & SQL)
+## 🧠 VenuAI OS
 
----
+AI-powered crowd analytics platform reducing congestion by ~30%.
 
-## 🌐 Let’s Connect & Collaborate
-
-* 🎮 **YouTube:** [https://www.youtube.com/channel/UCEPou_Of0PlXjsFY2h8km4g](https://www.youtube.com/channel/UCEPou_Of0PlXjsFY2h8km4g)
-* 📸 **Instagram:** [https://www.instagram.com/mrigeshkoyande/](https://www.instagram.com/mrigeshkoyande/)
-* 💼 **LinkedIn:** [https://in.linkedin.com/in/mrigesh-koyande-783309315](https://in.linkedin.com/in/mrigesh-koyande-783309315)
+### ⚙️ Tech Stack
+`React` `Node.js` `Firebase` `TensorFlow` `Google Maps API`
 
 ---
 
-## 📬 Reach Me
+## 💳 SafePay
 
-📧 **Email:** [mrigeshkoyande@gmail.com](mailto:mrigeshkoyande@gmail.com)
-📍 **Location:** Mumbai, India
+AI-enabled payment platform with fraud detection reducing fraud by ~25%.
+
+### ⚙️ Tech Stack
+`React` `Node.js` `PostgreSQL` `Machine Learning`
 
 ---
 
-✨ *If you like my work, don’t forget to ⭐ my repositories and support my journey!*
+## 🛰️ Sentinel-X
 
-🔥 *Gaming. Building. Learning. Repeating.* 🔥
+AI anomaly detection system with 40% faster alert processing.
 
-© 2025 **Mrigesh Koyande**
+### ⚙️ Tech Stack
+`Node.js` `FastAPI` `PostgreSQL` `Scikit-learn`
+
+---
+
+## 👁️ NextGard AI
+
+AI surveillance platform with 85%+ threat detection accuracy.
+
+### ⚙️ Tech Stack
+`React` `Python` `OpenCV` `TensorFlow`
+
+---
+
+## 💬 MindFlume
+
+AI-powered mental health chatbot with intelligent NLP responses.
+
+### ⚙️ Tech Stack
+`React` `Node.js` `Firebase` `NLP`
+
+---
+
+# 🏆 Achievements
+
+- 🥇 3× Hackathon Winner
+- 🎯 3× Hackathon Finalist
+- 🚀 Participated in 15+ Hackathons
+- 🤖 Built 12+ AI Projects
+- 🎤 Organized 2 Hackathons
+- 🌍 Open Source Contributor
+- 🎨 Strong UI/UX & Product Thinking
+- 🎥 Content Creator (AI + Development)
+
+---
+
+# 🎓 Education
+
+## 🏫 B.E. Computer Engineering
+
+**New Horizon Institute of Technology and Management**  
+📅 2024 – 2028
+
+---
+
+# 📜 Certifications
+
+- Google — Build Real World AI Applications (Gemini & Imagen)
+- Google — Prompt Design in Vertex AI
+- Deloitte — Technology, Data Analytics & Cyber Simulation
+- Electronic Arts — Software Engineering Simulation
+- Unstop — SDE Trainee
+- SkillLevel — Full Stack Web Development & Android Development
+
+---
+
+# 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mrigeshkoyande&show_icons=true&theme=tokyonight&hide_border=true" height="180em" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrigeshkoyande&layout=compact&theme=tokyonight&hide_border=true" height="180em" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mrigeshkoyande&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/mrigeshkoyande">
+    <img src="https://img.shields.io/badge/LinkedIn-Mrigesh%20Koyande-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="https://github.com/mrigeshkoyande">
+    <img src="https://img.shields.io/badge/GitHub-mrigeshkoyande-black?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="mailto:mrigeshkoyande@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+
+## 🔥 Building. Learning. Shipping. Repeating. 🔥
+
+⭐ *If you like my work, consider starring my repositories and following my journey!*
+
+</p>
+
+---
+
+<p align="center">
+  © 2026 <b>Mrigesh Koyande</b>
+</p>
