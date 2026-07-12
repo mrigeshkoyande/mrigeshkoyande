@@ -281,4 +281,3 @@ AI-powered mental health chatbot with intelligent NLP responses.
 <p align="center">
   © 2026 <b>Mrigesh Koyande</b>
 </p>
-.
